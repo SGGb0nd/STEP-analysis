@@ -1,0 +1,12 @@
+dataset,cell_type,n_low,n_high,n_regions_matched,n_sig_fdr05,n_sig_up,n_sig_down,mean_abs_lfc_top10,top_up_genes,top_down_genes
+Animal1_F,Inhibitory,1930,5056,6,58,17,41,0.6194729177463703,Tac2;Necab1;Ar;Oxtr;Cplx3,Sln;Nnat;Slc18a2;Isl1;Gpr165
+Animal1_F,Astrocyte,1128,626,6,53,6,47,0.9062362060122338,Sln;Gnrh1;Traf4;Nnat;Cxcl14,Cbln2;Ermn;Cpne5;Adcyap1;Sgk1
+Animal1_F,OD Immature 1,222,203,4,49,4,45,1.7766767029532662,Fn1;Cspg5;Sox8;Pdgfra,Syt4;Amigo2;Glra3;Isl1;Nos1
+Animal1_F,Excitatory,637,2070,6,27,16,11,0.6214059686102691,Pou3f2;Necab1;Slco1a4;Oxt;Igf1r,Calcr;Cartpt;Slc17a6;Nnat;Sln
+Animal1_F,Endothelial 2,51,51,0,25,13,12,3.288241703605555,Rgs5;Sln;Ttyh2;Mlc1;Cspg5,Ucn3;Adcyap1;Cck;Tac2;Crh
+Animal1_F,Microglia,118,78,3,23,3,20,1.9159916565524497,Gnrh1;Sln;Sst,Nos1;Slc17a6;Gabra1;Oprl1;Glra3
+Animal1_F,Endothelial 1,327,96,3,22,4,18,1.263123927229537,Sln;Irs4;Igf1r;Slco1a4,Mbp;Ucn3;Sox8;Adcyap1;Tac2
+Animal1_F,Endothelial 3,360,29,0,15,14,1,1.476607125770728,Tacr1;Avpr1a;Greb1;Isl1;Fezf1,Mbp
+Animal1_F,OD Mature 1,24,135,0,13,2,11,2.051425081140547,Gad1;Irs4,Col25a1;Mbp;Ucn3;Gem;Fbxw13
+Animal1_F,Pericytes,26,65,1,7,7,0,2.356875114527712,Sln;Rgs5;Ccnd2;Nos1;Klf4,
+Animal1_F,OD Mature 2,86,86,2,6,2,4,1.2670117622356438,Sln;Gnrh1,Oprl1;Adcyap1;Syt2;Ucn3

@@ -63,6 +63,9 @@ MERFISH, and STARmap spatial comparison panels are assembled separately by
 | CRC Visium HD microarchitectures and ligand-receptor programs | `notebooks/tutorials/crc_visium_hd_microarchitecture.ipynb` |
 | Prostate Slide-seq V2 representation | `notebooks/tutorials/prostate_slideseq_v2_representation.ipynb` |
 | Prostate Slide-seq V2 microarchitectures and ligand-receptor programs | `notebooks/tutorials/prostate_slideseq_v2_microarchitecture.ipynb` |
+| Brain MERFISH hypothalamus microarchitectures & cross-animal WL kernel transfer | `notebooks/tutorials/brain_merfish_hypothalamus_microarchitecture.ipynb` |
+| Brain STARmap PLUS whole-brain microarchitectures & cross-section WL kernel transfer | `notebooks/tutorials/brain_starmap_plus_microarchitecture.ipynb` |
+| Cross-technology brain microarchitecture transfer (MERFISH -> STARmap PLUS) | `notebooks/tutorials/brain_cross_platform_merfish_starmap_microarchitecture.ipynb` |
 
 ## MOSTA E16.5
 

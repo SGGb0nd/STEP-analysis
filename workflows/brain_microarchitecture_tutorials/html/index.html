@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<title>STEP Brain MicroArchitecture Tutorials — Local Results Hub</title>
+<style>
+  body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; margin: 0; background: #f8fafc; color: #0f172a; line-height: 1.5; }
+  header { background: #0b3d62; color: white; padding: 24px 36px; }
+  header h1 { margin: 0 0 6px 0; font-size: 22px; }
+  header p { margin: 0; opacity: 0.9; font-size: 14px; }
+  nav { background: #ffffff; border-bottom: 1px solid #e2e8f0; padding: 12px 36px; position: sticky; top: 0; z-index: 10; display: flex; gap: 12px; flex-wrap: wrap; }
+  nav a { text-decoration: none; color: #0b3d62; font-weight: 600; font-size: 13px; padding: 6px 12px; border-radius: 6px; background: #eef4f8; }
+  nav a:hover { background: #dbeafe; }
+  main { max-width: 1440px; margin: 24px auto; padding: 0 24px 60px; }
+  .cohort { background: #ffffff; border: 1px solid #e2e8f0; border-radius: 12px; padding: 24px; margin-bottom: 32px; box-shadow: 0 1px 3px rgba(0,0,0,0.05); }
+  .cohort-header { display: flex; justify-content: space-between; align-items: flex-start; gap: 16px; flex-wrap: wrap; border-bottom: 1px solid #e2e8f0; padding-bottom: 14px; margin-bottom: 18px; }
+  .cohort-header h2 { margin: 0 0 4px 0; font-size: 19px; color: #0b3d62; }
+  .subtitle { margin: 0; color: #475569; font-size: 13.5px; }
+  .btn { background: #00A087; color: white; text-decoration: none; padding: 9px 16px; border-radius: 8px; font-weight: 600; font-size: 13.5px; white-space: nowrap; }
+  .btn:hover { background: #00826d; }
+  .metrics-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(195px, 1fr)); gap: 12px; margin-bottom: 16px; }
+  .metric { background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 8px; padding: 12px 14px; display: flex; flex-direction: column; }
+  .metric .label { font-size: 11.5px; color: #64748b; font-weight: 600; text-transform: uppercase; letter-spacing: 0.03em; }
+  .metric .val { font-size: 19px; font-weight: 700; color: #0f172a; margin: 2px 0; }
+  .metric .sub { font-size: 11.8px; color: #475569; }
+  .csv-bar { background: #f1f5f9; border: 1px solid #e2e8f0; border-radius: 8px; padding: 10px 14px; margin-bottom: 18px; font-size: 12.5px; display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
+  .csv-pill { background: #ffffff; border: 1px solid #cbd5e1; color: #0f172a; text-decoration: none; padding: 3px 9px; border-radius: 999px; font-family: ui-monospace, SFMono-Regular, monospace; font-size: 11.5px; }
+  .csv-pill:hover { background: #dbeafe; border-color: #60a5fa; }
+  .fig-stack { display: flex; flex-direction: column; gap: 18px; }
+  .fig-card { border: 1px solid #e2e8f0; border-radius: 8px; padding: 14px; background: #fff; }
+  .fig-card h4 { margin: 0 0 10px 0; font-size: 14px; color: #1e293b; }
+  .fig-card img { width: 100%; height: auto; display: block; border-radius: 4px; }
+</style>
+</head>
+<body>
+<header>
+  <h1>STEP Brain MicroArchitecture Tutorials — Local Results Viewer</h1>
+  <p>Macro &amp; micro-scale physical spatial locations, graph structure, LIANA+ ligand-receptor signaling, panel-background-aware pathways, coherence reprogramming, sex rewiring, and WL graph-kernel transfer (executed on Google Colab Tesla T4 GPU).</p>
+</header>
+<nav>
+  <a href="#merfish_hypothalamus">1. MERFISH Hypothalamus (Animal 1 → 7)</a>
+  <a href="#starmap_plus">2. STARmap PLUS Whole Brain (sagittal1 → 2)</a>
+  <a href="#cross_platform_merfish_starmap">3. Cross-Platform (MERFISH → STARmap PLUS)</a>
+  <a href="brain_merfish_hypothalamus_microarchitecture.html" target="_blank">Full Notebook 1 HTML ↗</a>
+  <a href="brain_starmap_plus_microarchitecture.html" target="_blank">Full Notebook 2 HTML ↗</a>
+  <a href="brain_cross_platform_merfish_starmap_microarchitecture.html" target="_blank">Full Notebook 3 HTML ↗</a>
+</nav>
+<main>
+    <section id="merfish_hypothalamus" class="cohort">
+      <div class="cohort-header">
+        <div>
+          <h2>1. Cross-Animal & Cross-Sex Mouse Hypothalamus (MERFISH)</h2>
+          <p class="subtitle">Female Animal 1 (5 Bregmas, 28,317 cells) → Male Animal 7 (matched 5 Bregmas, 26,454 cells) · 15 cell classes · 155 targeted genes</p>
+        </div>
+        <a class="btn" href="brain_merfish_hypothalamus_microarchitecture.html" target="_blank">Open Full Executed Tutorial HTML →</a>
+      </div>
+      <div class="metrics-grid">
+        <div class="metric"><span class="label">WL Transfer vs Null</span><span class="val">p = 2.0e-03</span><span class="sub">AUROC 0.523 · 4/5 robust</span></div>
+        <div class="metric"><span class="label">Composition Diag r</span><span class="val">0.986</span><span class="sub">off-diag 0.450</span></div>
+        <div class="metric"><span class="label">Contact-Edge Concordance</span><span class="val">r = 0.965</span><span class="sub">Spearman ρ = 0.722</span></div>
+        <div class="metric"><span class="label">Molecular DEG Diag r</span><span class="val">0.848</span><span class="sub">off-diag -0.122 (155 genes)</span></div>
+        <div class="metric"><span class="label">Curated Modules (F vs M)</span><span class="val">r = 0.927</span><span class="sub">8 neuroendocrine modules (155-gene bg)</span></div>
+        <div class="metric"><span class="label">Sex Within-MA Rewiring</span><span class="val">197 MA-gene</span><span class="sub">167 same-cell-class (DiD FDR<0.05)</span></div>
+        <div class="metric"><span class="label">Coherence Reprogramming</span><span class="val">298 DEGs</span><span class="sub">A1 vs A7 r = 0.412</span></div>
+      </div>
+      <div class="csv-bar"><strong>Exported CSV Tables:</strong> <a class="csv-pill" href="../merfish_hypothalamus/tables/coherence_contrast_ct_summary.csv" target="_blank">coherence_contrast_ct_summary.csv</a> <a class="csv-pill" href="../merfish_hypothalamus/tables/coherence_contrast_degs.csv" target="_blank">coherence_contrast_degs.csv</a> <a class="csv-pill" href="../merfish_hypothalamus/tables/ma_degs_query.csv" target="_blank">ma_degs_query.csv</a> <a class="csv-pill" href="../merfish_hypothalamus/tables/ma_degs_ref.csv" target="_blank">ma_degs_ref.csv</a> <a class="csv-pill" href="../merfish_hypothalamus/tables/ma_summary.csv" target="_blank">ma_summary.csv</a> <a class="csv-pill" href="../merfish_hypothalamus/tables/pathway_enrichment.csv" target="_blank">pathway_enrichment.csv</a> <a class="csv-pill" href="../merfish_hypothalamus/tables/sex_within_ma_rewiring.csv" target="_blank">sex_within_ma_rewiring.csv</a> <a class="csv-pill" href="../merfish_hypothalamus/tables/wl_transfer_per_ma.csv" target="_blank">wl_transfer_per_ma.csv</a></div>
+      <div class="fig-stack">
+        <div class="fig-card">
+          <h4>Macro Spatial Positions & Anatomical Localization</h4>
+          <a href="../merfish_hypothalamus/fig1_macro_spatial_overview.png" target="_blank"><img src="../merfish_hypothalamus/fig1_macro_spatial_overview.png" alt="Macro Spatial Positions & Anatomical Localization" loading="lazy"/></a>
+        </div>
+        <div class="fig-card">
+          <h4>MA Structure: Average Contact Graphs, Composition & Focal Anchor Enrichment</h4>
+          <a href="../merfish_hypothalamus/fig2_ma_structure_summary.png" target="_blank"><img src="../merfish_hypothalamus/fig2_ma_structure_summary.png" alt="MA Structure: Average Contact Graphs, Composition & Focal Anchor Enrichment" loading="lazy"/></a>
+        </div>
+        <div class="fig-card">
+          <h4>Molecular Features: MA-Specific DEGs & Spatial Marker Maps</h4>
+          <a href="../merfish_hypothalamus/fig3_ma_molecular_features.png" target="_blank"><img src="../merfish_hypothalamus/fig3_ma_molecular_features.png" alt="Molecular Features: MA-Specific DEGs & Spatial Marker Maps" loading="lazy"/></a>
+        </div>
+        <div class="fig-card">
+          <h4>Cross-Dataset WL Graph-Kernel Reproducibility Dashboard</h4>
+          <a href="../merfish_hypothalamus/fig4_reproducibility_dashboard.png" target="_blank"><img src="../merfish_hypothalamus/fig4_reproducibility_dashboard.png" alt="Cross-Dataset WL Graph-Kernel Reproducibility Dashboard" loading="lazy"/></a>
+        </div>
+        <div class="fig-card">
+          <h4>Micro-Scale Physical Spatial Locations (Animal 1 Prototypes vs WL-Matched Animal 7)</h4>
+          <a href="../merfish_hypothalamus/fig5_paired_physical_niches.png" target="_blank"><img src="../merfish_hypothalamus/fig5_paired_physical_niches.png" alt="Micro-Scale Physical Spatial Locations (Animal 1 Prototypes vs WL-Matched Animal 7)" loading="lazy"/></a>
+        </div>
+        <div class="fig-card">
+          <h4>Curated Functional Modules, Female-vs-Male Within-MA Rewiring & Same-Cell-Class Coherence Reprogramming</h4>
+          <a href="../merfish_hypothalamus/fig6_functional_and_coherence_reprogramming.png" target="_blank"><img src="../merfish_hypothalamus/fig6_functional_and_coherence_reprogramming.png" alt="Curated Functional Modules, Female-vs-Male Within-MA Rewiring & Same-Cell-Class Coherence Reprogramming" loading="lazy"/></a>
+        </div>
+      </div>
+    </section>
+    <section id="starmap_plus" class="cohort">
+      <div class="cohort-header">
+        <div>
+          <h2>2. Whole-Brain Cross-Section Mouse CNS (STARmap PLUS)</h2>
+          <p class="subtitle">sagittal1 (89,897 cells) → sagittal2 (121,441 cells) · 25 shared cell types · 1,022 genes</p>
+        </div>
+        <a class="btn" href="brain_starmap_plus_microarchitecture.html" target="_blank">Open Full Executed Tutorial HTML →</a>
+      </div>
+      <div class="metrics-grid">
+        <div class="metric"><span class="label">WL Transfer vs Null</span><span class="val">p = 1.3e-198</span><span class="sub">AUROC 0.741 · 5/5 robust</span></div>
+        <div class="metric"><span class="label">Composition Diag r</span><span class="val">0.949</span><span class="sub">off-diag -0.011</span></div>
+        <div class="metric"><span class="label">Contact-Edge Concordance</span><span class="val">r = 0.975</span><span class="sub">Spearman ρ = 0.780</span></div>
+        <div class="metric"><span class="label">Molecular DEG Diag r</span><span class="val">0.876</span><span class="sub">off-diag -0.192 (1022 genes)</span></div>
+        <div class="metric"><span class="label">LIANA+ L-R Signaling</span><span class="val">3908 axes</span><span class="sub">135 unique pairs across 5/5 MAs</span></div>
+        <div class="metric"><span class="label">Panel-Aware Pathways</span><span class="val">diag r = 0.803</span><span class="sub">4 FDR<0.05 (N=1022 bg)</span></div>
+        <div class="metric"><span class="label">Coherence Reprogramming</span><span class="val">2570 DEGs</span><span class="sub">sag1 vs sag2 r = 0.377</span></div>
+      </div>
+      <div class="csv-bar"><strong>Exported CSV Tables:</strong> <a class="csv-pill" href="../starmap_plus/tables/coherence_contrast_ct_summary.csv" target="_blank">coherence_contrast_ct_summary.csv</a> <a class="csv-pill" href="../starmap_plus/tables/coherence_contrast_degs.csv" target="_blank">coherence_contrast_degs.csv</a> <a class="csv-pill" href="../starmap_plus/tables/coherence_contrast_pathways.csv" target="_blank">coherence_contrast_pathways.csv</a> <a class="csv-pill" href="../starmap_plus/tables/liana_lr.csv" target="_blank">liana_lr.csv</a> <a class="csv-pill" href="../starmap_plus/tables/ma_degs_query.csv" target="_blank">ma_degs_query.csv</a> <a class="csv-pill" href="../starmap_plus/tables/ma_degs_ref.csv" target="_blank">ma_degs_ref.csv</a> <a class="csv-pill" href="../starmap_plus/tables/ma_summary.csv" target="_blank">ma_summary.csv</a> <a class="csv-pill" href="../starmap_plus/tables/pathway_enrichment.csv" target="_blank">pathway_enrichment.csv</a> <a class="csv-pill" href="../starmap_plus/tables/wl_transfer_per_ma.csv" target="_blank">wl_transfer_per_ma.csv</a></div>
+      <div class="fig-stack">
+        <div class="fig-card">
+          <h4>Macro Spatial Positions & Whole-Brain Anatomical Localization</h4>
+          <a href="../starmap_plus/fig1_macro_spatial_overview.png" target="_blank"><img src="../starmap_plus/fig1_macro_spatial_overview.png" alt="Macro Spatial Positions & Whole-Brain Anatomical Localization" loading="lazy"/></a>
+        </div>
+        <div class="fig-card">
+          <h4>MA Structure: Average Contact Graphs, Composition & Focal Anchor Enrichment</h4>
+          <a href="../starmap_plus/fig2_ma_structure_summary.png" target="_blank"><img src="../starmap_plus/fig2_ma_structure_summary.png" alt="MA Structure: Average Contact Graphs, Composition & Focal Anchor Enrichment" loading="lazy"/></a>
+        </div>
+        <div class="fig-card">
+          <h4>Molecular Features: 1,022-Gene MA-Specific DEGs & Spatial Marker Maps</h4>
+          <a href="../starmap_plus/fig3_ma_molecular_features.png" target="_blank"><img src="../starmap_plus/fig3_ma_molecular_features.png" alt="Molecular Features: 1,022-Gene MA-Specific DEGs & Spatial Marker Maps" loading="lazy"/></a>
+        </div>
+        <div class="fig-card">
+          <h4>MA-Specific Cell-Cell Ligand-Receptor Signaling Programs (LIANA+ mouseconsensus)</h4>
+          <a href="../starmap_plus/fig3b_ma_ligand_receptor.png" target="_blank"><img src="../starmap_plus/fig3b_ma_ligand_receptor.png" alt="MA-Specific Cell-Cell Ligand-Receptor Signaling Programs (LIANA+ mouseconsensus)" loading="lazy"/></a>
+        </div>
+        <div class="fig-card">
+          <h4>Cross-Section WL Graph-Kernel Reproducibility Dashboard (sagittal1 → sagittal2)</h4>
+          <a href="../starmap_plus/fig4_reproducibility_dashboard.png" target="_blank"><img src="../starmap_plus/fig4_reproducibility_dashboard.png" alt="Cross-Section WL Graph-Kernel Reproducibility Dashboard (sagittal1 → sagittal2)" loading="lazy"/></a>
+        </div>
+        <div class="fig-card">
+          <h4>Micro-Scale Physical Spatial Locations (sagittal1 Prototypes vs WL-Matched sagittal2)</h4>
+          <a href="../starmap_plus/fig5_paired_physical_niches.png" target="_blank"><img src="../starmap_plus/fig5_paired_physical_niches.png" alt="Micro-Scale Physical Spatial Locations (sagittal1 Prototypes vs WL-Matched sagittal2)" loading="lazy"/></a>
+        </div>
+        <div class="fig-card">
+          <h4>Panel-Background-Controlled GO Biological Process & Reactome Enrichment (N=1,022 Universe)</h4>
+          <a href="../starmap_plus/fig6_ma_functional_pathways.png" target="_blank"><img src="../starmap_plus/fig6_ma_functional_pathways.png" alt="Panel-Background-Controlled GO Biological Process & Reactome Enrichment (N=1,022 Universe)" loading="lazy"/></a>
+        </div>
+        <div class="fig-card">
+          <h4>Same-Cell-Type, Same-Region Low- vs High-Coherence Transcriptional & Pathway Reprogramming</h4>
+          <a href="../starmap_plus/fig6_functional_and_coherence_reprogramming.png" target="_blank"><img src="../starmap_plus/fig6_functional_and_coherence_reprogramming.png" alt="Same-Cell-Type, Same-Region Low- vs High-Coherence Transcriptional & Pathway Reprogramming" loading="lazy"/></a>
+        </div>
+      </div>
+    </section>
+    <section id="cross_platform_merfish_starmap" class="cohort">
+      <div class="cohort-header">
+        <div>
+          <h2>3. Cross-Technology Mouse Brain Transfer (MERFISH → STARmap PLUS)</h2>
+          <p class="subtitle">MERFISH C57BL6J-1.050 (32,013 cells) → STARmap PLUS well06 (53,099 cells) · 14 shared broad cell types · 432 shared genes</p>
+        </div>
+        <a class="btn" href="brain_cross_platform_merfish_starmap_microarchitecture.html" target="_blank">Open Full Executed Tutorial HTML →</a>
+      </div>
+      <div class="metrics-grid">
+        <div class="metric"><span class="label">WL Transfer vs Null</span><span class="val">p = 1.6e-17</span><span class="sub">AUROC 0.569 · 4/5 robust</span></div>
+        <div class="metric"><span class="label">Composition Diag r</span><span class="val">0.739</span><span class="sub">off-diag 0.091</span></div>
+        <div class="metric"><span class="label">Contact-Edge Concordance</span><span class="val">r = 0.633</span><span class="sub">Spearman ρ = 0.566</span></div>
+        <div class="metric"><span class="label">Molecular DEG Diag r</span><span class="val">0.620</span><span class="sub">off-diag 0.021 (432 genes)</span></div>
+        <div class="metric"><span class="label">WL Specificity Control</span><span class="val">4/5 robust</span><span class="sub">Flagged: MA 5 · robust comp r=0.866</span></div>
+        <div class="metric"><span class="label">Cross-Tech Pathways</span><span class="val">diag r = 0.378</span><span class="sub">off-diag -0.028 (N=432 bg)</span></div>
+        <div class="metric"><span class="label">Coherence Reprogramming</span><span class="val">r = 0.276</span><span class="sub">335 shared FDR<0.05 pairs</span></div>
+      </div>
+      <div class="csv-bar"><strong>Exported CSV Tables:</strong> <a class="csv-pill" href="../cross_platform_merfish_starmap/tables/coherence_contrast_ct_summary.csv" target="_blank">coherence_contrast_ct_summary.csv</a> <a class="csv-pill" href="../cross_platform_merfish_starmap/tables/coherence_contrast_degs.csv" target="_blank">coherence_contrast_degs.csv</a> <a class="csv-pill" href="../cross_platform_merfish_starmap/tables/coherence_contrast_pathways.csv" target="_blank">coherence_contrast_pathways.csv</a> <a class="csv-pill" href="../cross_platform_merfish_starmap/tables/ma_degs_query.csv" target="_blank">ma_degs_query.csv</a> <a class="csv-pill" href="../cross_platform_merfish_starmap/tables/ma_degs_ref.csv" target="_blank">ma_degs_ref.csv</a> <a class="csv-pill" href="../cross_platform_merfish_starmap/tables/ma_summary.csv" target="_blank">ma_summary.csv</a> <a class="csv-pill" href="../cross_platform_merfish_starmap/tables/pathway_enrichment.csv" target="_blank">pathway_enrichment.csv</a> <a class="csv-pill" href="../cross_platform_merfish_starmap/tables/wl_transfer_per_ma.csv" target="_blank">wl_transfer_per_ma.csv</a></div>
+      <div class="fig-stack">
+        <div class="fig-card">
+          <h4>Macro Spatial Positions & Anatomical Localization (MERFISH)</h4>
+          <a href="../cross_platform_merfish_starmap/fig1_macro_spatial_overview.png" target="_blank"><img src="../cross_platform_merfish_starmap/fig1_macro_spatial_overview.png" alt="Macro Spatial Positions & Anatomical Localization (MERFISH)" loading="lazy"/></a>
+        </div>
+        <div class="fig-card">
+          <h4>MA Structure: Average Contact Graphs, Composition & Focal Anchor Enrichment</h4>
+          <a href="../cross_platform_merfish_starmap/fig2_ma_structure_summary.png" target="_blank"><img src="../cross_platform_merfish_starmap/fig2_ma_structure_summary.png" alt="MA Structure: Average Contact Graphs, Composition & Focal Anchor Enrichment" loading="lazy"/></a>
+        </div>
+        <div class="fig-card">
+          <h4>Molecular Features: MA-Specific DEGs & Spatial Marker Maps</h4>
+          <a href="../cross_platform_merfish_starmap/fig3_ma_molecular_features.png" target="_blank"><img src="../cross_platform_merfish_starmap/fig3_ma_molecular_features.png" alt="Molecular Features: MA-Specific DEGs & Spatial Marker Maps" loading="lazy"/></a>
+        </div>
+        <div class="fig-card">
+          <h4>Cross-Technology WL Graph-Kernel Reproducibility Dashboard</h4>
+          <a href="../cross_platform_merfish_starmap/fig4_reproducibility_dashboard.png" target="_blank"><img src="../cross_platform_merfish_starmap/fig4_reproducibility_dashboard.png" alt="Cross-Technology WL Graph-Kernel Reproducibility Dashboard" loading="lazy"/></a>
+        </div>
+        <div class="fig-card">
+          <h4>Micro-Scale Physical Spatial Locations (MERFISH Prototypes vs WL-Matched STARmap PLUS)</h4>
+          <a href="../cross_platform_merfish_starmap/fig5_paired_physical_niches.png" target="_blank"><img src="../cross_platform_merfish_starmap/fig5_paired_physical_niches.png" alt="Micro-Scale Physical Spatial Locations (MERFISH Prototypes vs WL-Matched STARmap PLUS)" loading="lazy"/></a>
+        </div>
+        <div class="fig-card">
+          <h4>WL Null-Calibrated Specificity Control, Cross-Platform Pathway Concordance & Coherence Reprogramming</h4>
+          <a href="../cross_platform_merfish_starmap/fig6_functional_and_coherence_reprogramming.png" target="_blank"><img src="../cross_platform_merfish_starmap/fig6_functional_and_coherence_reprogramming.png" alt="WL Null-Calibrated Specificity Control, Cross-Platform Pathway Concordance & Coherence Reprogramming" loading="lazy"/></a>
+        </div>
+      </div>
+    </section>
+</main>
+</body>
+</html>

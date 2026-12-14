@@ -1,0 +1,28 @@
+dataset,cell_type,n_low,n_high,n_regions_matched,n_sig_fdr05,n_sig_up,n_sig_down,mean_abs_lfc_top10,top_up_genes,top_down_genes
+MERFISH_C57BL6J,inhibitory neuron,1288,4804,4,189,106,83,1.9162059454401272,Lhx6;Coro6;Nxph1;Nkx2-1;Kit,Drd3;Isl1;Kcng1;Lpl;Gfra1
+MERFISH_C57BL6J,excitatory neuron,475,4271,3,153,53,100,1.6994946595159965,Grik3;Tshz2;Nxph1;Nxph3;Galnt14,Ddit4l;Zfhx4;Calb1;Cux2;Lhx2
+MERFISH_C57BL6J,astrocyte,1240,363,5,107,24,83,2.330270939461337,Grin2c;Slc7a10;Gabbr2;Mfge8;S1pr1,Gfap;Zic1;Hopx;Serpinf1;Sulf2
+MERFISH_C57BL6J,endothelial cell,961,168,2,79,3,76,1.6379406900682305,Tgfb2;St8sia6;Fn1,Gfap;Igfbp4;Aqp4;Sulf2;Serpinf1
+MERFISH_C57BL6J,oligodendrocyte,466,969,3,67,4,63,1.321358744243496,Bmp4;Klk6;Vcan;Cux2,Pde1a;Fam107a;Gfap;Satb2;Igfbp4
+MERFISH_C57BL6J,vascular and leptomeningeal cell,76,173,2,54,21,33,3.7326117011072695,Col15a1;Fbln2;Col12a1;Rgs5;Col18a1,Gfap;Coch;Cldn11;Pax6;Igfbp6
+MERFISH_C57BL6J,pericyte,298,34,0,46,29,17,3.2789717294554306,Sox11;Car4;Grm3;Adora2a;Abcc9,Gfap;Igfbp4;Col18a1;Serpinf1;Aqp4
+MERFISH_C57BL6J,neuroblast,18,203,0,40,1,39,2.8713742082886418,Nptx2,St18;C1ql3;Prox1;Egln3;Slc18a2
+MERFISH_C57BL6J,oligodendrocyte precursor cell,429,16,0,37,26,11,2.7059382350117835,Bmp4;Lpl;Slc5a7;Prss35;Gng8,Neurod6;Neurod2;Cbln2;Zic1;Grik3
+MERFISH_C57BL6J,macrophage,28,53,0,18,7,11,3.3701505439593147,S1pr1;Rgs5;Grin2c;Gfra1;Ctsc,Osr1;Kit;Il31ra;Gfap;Cldn11
+MERFISH_C57BL6J,microglia,239,28,1,15,3,12,2.785317757545429,Ctss;Spon1;C1ql1,Cux2;Satb1;Rorb;Neurod2;Chrm3
+MERFISH_C57BL6J,vascular smooth muscle cell,42,23,1,8,1,7,3.8494062121693586,Rgs5,Gfap;Dcn;Col18a1;Igfbp4;Serpinf1
+STARmap_well06,excitatory neuron,904,12421,3,217,0,217,1.7809633393698179,,Lypd1;Prkcd;Crym;Ppp1r1b;Rprm
+STARmap_well06,oligodendrocyte,884,1376,3,157,0,157,1.8418267969355064,,Ramp3;Prkcd;Slc17a7;Prox1;Hs3st4
+STARmap_well06,astrocyte,1444,594,4,144,2,142,1.572764534564992,Mfge8;Hdc,Slc17a7;Prkcd;Pde1a;Adora1;Ramp3
+STARmap_well06,inhibitory neuron,1396,205,4,110,17,93,2.1606453400896712,Slc32a1;Coro6;Cyp26b1;Rbp4;Lypd6,Slc17a7;Lypd1;C1ql3;Pde1a;Bhlhe22
+STARmap_well06,microglia,565,243,4,109,1,108,1.9546647175427687,Fn1,Slc17a7;Pde1a;Lypd1;Slc30a3;Gabbr2
+STARmap_well06,choroid plexus epithelial cell,21,291,0,102,0,102,4.194901607621976,,Htr2c;A2m;Spon1;Igf2;Otx2
+STARmap_well06,vascular and leptomeningeal cell,212,842,0,82,13,69,2.118835760279324,Rgs5;Slc17a7;Kitl;Fbln2;Ebf1,Cldn11;Igfbp4;Coch;Egln3;Gfap
+STARmap_well06,oligodendrocyte precursor cell,281,122,2,73,1,72,2.613950014891823,Chrna3,Slc17a7;Pde1a;Gabbr2;Lypd1;Crym
+STARmap_well06,cholinergic or monoaminergic neuron,142,180,0,57,0,57,1.938065489417916,,Sv2c;Hdc;Dlk1;Sncg;Prph
+STARmap_well06,ependymal cell,191,391,0,45,1,44,1.8536142231360242,Sstr2,Id4;Gpr50;Aqp4;Fam107a;Crym
+STARmap_well06,pericyte,994,101,4,16,6,10,1.6661590712947683,Dgkk;Otp;Cldn5;Otof;Cited1,Slc17a7;Pde1a;Prkcd;Etv1;Crym
+STARmap_well06,vascular smooth muscle cell,159,107,0,7,2,5,1.952953434975112,Rgs5;Shox2,Igfbp4;Gfap;Col18a1;Fn1;Synpo2
+STARmap_well06,endothelial cell,37,24,1,2,0,2,2.6537094301160127,,Ntng1;Prkcd
+STARmap_well06,neuroblast,133,62,0,2,0,2,1.6881593670679726,,Gnb3;Cdhr1
+STARmap_well06,macrophage,143,64,0,1,0,1,1.494816886061578,,Igfbp4

@@ -25,3 +25,6 @@ Source accessions and the expected local data layout are listed in
 | `crc_visium_hd_microarchitecture.ipynb` | CRC microarchitecture and ligand-receptor analysis |
 | `prostate_slideseq_v2_representation.ipynb` | Joint prostate Slide-seq V2 representation and spatial domains |
 | `prostate_slideseq_v2_microarchitecture.ipynb` | Prostate microarchitecture and ligand-receptor analysis |
+| `brain_merfish_hypothalamus_microarchitecture.ipynb` | Mouse hypothalamus MERFISH microarchitectures: structure, physical spatial locations, molecular signatures, and cross-animal/sex WL graph-kernel transfer (Animal 1 Female -> Animal 7 Male) |
+| `brain_starmap_plus_microarchitecture.ipynb` | Whole-brain STARmap PLUS microarchitectures (1,022 genes): anatomical localization, paired physical niche maps, molecular DEGs, and cross-section WL graph-kernel transfer (`sagittal1` -> `sagittal2`) |
+| `brain_cross_platform_merfish_starmap_microarchitecture.ipynb` | Cross-technology mouse brain microarchitecture transfer: WL graph kernel learned on MERFISH (`C57BL6J-1.050`) applied to STARmap PLUS (`well06`, 432 shared genes, 14 shared cell types) |

@@ -1,0 +1,32 @@
+{
+  "auroc_vs_null": 0.52345088,
+  "mwu_pvalue": 0.002040463556255115,
+  "real_median_wl_sim": 0.8013440370559692,
+  "null_median_wl_sim": 0.7970240116119385,
+  "comp_diag_r": 0.9861927003171067,
+  "comp_offdiag_r": 0.45008927888124095,
+  "edge_pearson_r": 0.9654488576775075,
+  "edge_spearman_rho": 0.721508355133404,
+  "mol_diag_r": 0.8482796542638551,
+  "mol_offdiag_r": -0.1224600301785237,
+  "n_shared_cts": 15,
+  "n_shared_genes": 155,
+  "n_graphs_A": 2500,
+  "n_graphs_B": 2500,
+  "global_null_q95": 0.8671367138624191,
+  "n_robust_mas": 4,
+  "curated_module_conc_r": 0.9267517807927235,
+  "sex_rewiring_ma_sig_pairs": 197,
+  "sex_rewiring_same_ct_sig_pairs": 167,
+  "sex_rewiring_module_sig_pairs": 18,
+  "coherence_reprog_sig_pairs_ref": 298,
+  "coherence_reprog_n_cts_sig": 11,
+  "coherence_reprog_A_vs_B_r": 0.4115730022650754,
+  "top_reprogrammed_cell_types": [
+    "Inhibitory",
+    "Astrocyte",
+    "OD Immature 1",
+    "Excitatory",
+    "Endothelial 2"
+  ]
+}

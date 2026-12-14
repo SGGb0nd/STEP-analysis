@@ -1,0 +1,47 @@
+{
+  "auroc_vs_null": 0.56889656,
+  "mwu_pvalue": 1.624908623198272e-17,
+  "real_median_wl_sim": 0.8585487604141235,
+  "null_median_wl_sim": 0.837907075881958,
+  "comp_diag_r": 0.7390874065146951,
+  "comp_offdiag_r": 0.09115570895217473,
+  "edge_pearson_r": 0.6333359877725642,
+  "edge_spearman_rho": 0.566368987098693,
+  "mol_diag_r": 0.6202179401506184,
+  "mol_offdiag_r": 0.020729279296891428,
+  "n_shared_cts": 14,
+  "n_shared_genes": 432,
+  "n_graphs_A": 2500,
+  "n_graphs_B": 2500,
+  "global_null_q95": 0.8797143697738647,
+  "n_robust_mas": 4,
+  "robust_mas": [
+    "MA 1",
+    "MA 2",
+    "MA 3",
+    "MA 4"
+  ],
+  "unmatched_low_conf_mas": [
+    "MA 5"
+  ],
+  "robust_comp_diag_r": 0.8663816689960603,
+  "robust_mol_diag_r": 0.6100232156379221,
+  "pathway_bg_size": 432,
+  "pathway_sig_fdr05_ref": 10,
+  "pathway_sig_fdr05_query": 5,
+  "pathway_diag_r_all": 0.34968286912136254,
+  "pathway_diag_r_robust": 0.37797220820739075,
+  "pathway_offdiag_r_robust": -0.0275465204724563,
+  "coherence_reprog_sig_pairs_ref": 813,
+  "coherence_reprog_sig_pairs_query": 1124,
+  "coherence_reprog_cross_platform_r": 0.2760205573800454,
+  "coherence_reprog_cross_platform_rho": 0.21134070852600556,
+  "coherence_reprog_both_fdr05": 335,
+  "top_reprogrammed_cell_types": [
+    "inhibitory neuron",
+    "excitatory neuron",
+    "astrocyte",
+    "endothelial cell",
+    "oligodendrocyte"
+  ]
+}

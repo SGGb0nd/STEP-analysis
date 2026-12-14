@@ -1,0 +1,52 @@
+{
+  "cohort": "within_hpf_starmap_k4",
+  "selected_model": "Sub_molecular_cell_type_K4",
+  "selection_rationale": "Simultaneous global peak of Normalized Graph Laplacian Eigengap (0.2231) and WL-Distance Silhouette (0.3458) across K=2..8",
+  "n_cells_ref": 6779,
+  "n_cells_query": 5494,
+  "n_clusters": 4,
+  "n_graphs_ref": 852,
+  "n_graphs_query": 540,
+  "eigengap": 0.2231228722809812,
+  "wl_silhouette": 0.3457915750143298,
+  "auroc_vs_null": 0.6234567901234569,
+  "mwu_pvalue": 1.0785245062460611e-12,
+  "real_median_wl_sim": 0.8344599008560181,
+  "null_median_wl_sim": 0.7921654582023621,
+  "global_null_q95": 0.8735467582941056,
+  "n_sig_above_own_null": 4,
+  "min_ref_n": 126,
+  "min_query_n": 39,
+  "comp_diag_r": 0.9534008297030099,
+  "comp_offdiag_r": 0.0551165905229092,
+  "edge_pearson_r": 0.9721278231042878,
+  "edge_spearman_rho": 0.5006813499901152,
+  "mol_diag_r": 0.8586594005581686,
+  "mol_offdiag_r": -0.2317942532904951,
+  "subregion_enrichment_diag_r": 0.8680090443322639,
+  "pathway_bg_size": 1022,
+  "pathway_libraries": [
+    "Curated_Neurobiology",
+    "GO_BP"
+  ],
+  "pathway_sig_fdr05_ref": 5,
+  "pathway_sig_fdr05_query": 5,
+  "pathway_diag_r": 0.6075114350337631,
+  "pathway_offdiag_r": 0.08637263149152975,
+  "liana_sig_interactions": 917,
+  "liana_unique_lr_pairs": 101,
+  "liana_mas_with_lr": 4,
+  "liana_per_ma_counts": {
+    "MA 1": 86,
+    "MA 2": 180,
+    "MA 3": 230,
+    "MA 4": 421
+  },
+  "ma_identities": {
+    "MA 1": "CA1 pyramidal (FIBCD1/POU3F1)",
+    "MA 2": "CA2/CA3 pyramidal (HS3ST4/NR4A3)",
+    "MA 3": "DG granule/SGZ (PROX1/C1QL2)",
+    "MA 4": "Mol.-layer & fissure glia-vascular (SLC1A3/CLU/SPARC)"
+  },
+  "elapsed_s": 9.9
+}
